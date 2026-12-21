@@ -9,7 +9,7 @@ redirect_from:
 
 # Junteng Liu
 
-First-year PhD candidate at the [HKUST NLP Group](https://github.com/academicpages/academicpages.github.io). My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
+First-year PhD candidate at the HKUST NLP Group. My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
 
 ## Academic Background
 
